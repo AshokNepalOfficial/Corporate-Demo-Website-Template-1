@@ -16,7 +16,7 @@ This template provides a complete corporate website layout, including:
 * About, Services, Clients, and Contact pages
 * Shop page for showcasing products
 * Video integration for promotions or presentations
-* Icon support via **FontAwesome Pro v6.7.2**
+* Icon support via **FontAwesome Pro v6.7.2** (We consider to use it by extracting it in fontawesome-pro_v6.7.2_web exact folder inside )
 * Fully responsive design for desktops, tablets, and mobiles
 
 This template is ideal for **demonstrating corporate websites**, creating demos, or starting a live business website quickly.
